@@ -7,6 +7,8 @@ export const Footer = () => {
         &copy; {new Date().getFullYear()}{" "}
         <span className="opacity-70">All rights reserved.</span>{" "}
         <br className="sm:hidden" />
+        <span className="opacity-70 italic">"Let's build what doesn't exist yet." — Proneil Sengupta</span>
+        <br />
         <span
           className="glitch text-neon"
           data-text="Crafted in the dark by Proneil"
@@ -14,8 +16,8 @@ export const Footer = () => {
           Crafted in the dark by <span className="font-bold">Proneil</span>
         </span>
       </p>
-      <a
-        href="#hero"
+      
+       <a href="#hero"
         className="p-2 rounded-full bg-primary/20 hover:bg-primary/40 text-primary transition-colors animate-pulse-subtle border border-primary shadow-lg"
       >
         <ArrowUp size={20} />
