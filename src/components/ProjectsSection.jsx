@@ -4,39 +4,39 @@ const projects = [
   {
     id: 1,
     title: "AI Stethoscope",
-    description: "ESP32-edge AI stethoscope for real-time heart murmur detection.",
-    image: "visualisation.jpeg", // your image file
-    tags: ["ESP32", "TinyML", "Edge AI"],
-    demoUrl: "#", // optional hosted demo
+    description: "ESP32-edge AI stethoscope for real-time heart sound classification across 4 heart valves with up to 90% accuracy.",
+    image: "visualisation.jpeg",
+    tags: ["ESP32", "TinyML", "TensorFlow", "Edge AI"],
+    demoUrl: "#",
     githubUrl: "https://github.com/ProneilS/AI-Stethoscope",
   },
   {
     id: 2,
-    title: "YouTube Video: DaVinci & Photoshop",
-    description: "Edited a video in DaVinci Resolve & designed a thumbnail in Photoshop.",
-    image: "https://img.youtube.com/vi/SP6nLwzvuIA/maxresdefault.jpg", // video thumbnail
-    tags: ["DaVinci Resolve", "Photoshop"],
-    demoUrl: "https://www.youtube.com/watch?v=SP6nLwzvuIA",
-    githubUrl: "",
+    title: "Personal Portfolio",
+    description: "Full-stack portfolio with React frontend, Node.js/Express backend, MySQL database, and RESTful API. Lighthouse score: 97.",
+    image: "portfolio-thumbnail.png",
+    tags: ["React", "Node.js", "MySQL", "Tailwind CSS"],
+    demoUrl: "https://www.proneil.dev",
+    githubUrl: "https://github.com/ProneilS/Portfolio",
   },
   {
     id: 3,
     title: "Robotic Hand",
-    description: "Gesture-controlled robotic hand with working code and live demo.",
-    image: "robothand.jpeg", // placeholder until you send
-    tags: ["Robotics", "Servo", "Embedded"],
+    description: "Gesture-controlled robotic hand performing yoga mudras using 4 servo motors with real-time LED display identification.",
+    image: "robothand.jpeg",
+    tags: ["Robotics", "Servo", "Embedded", "Arduino"],
     demoUrl: "#",
     githubUrl: "#",
   },
   {
-  id: 4,
-  title: "Flappy Bird Clone",
-  description: "A browser-based remake of Flappy Bird using vanilla JS and HTML5 Canvas.",
-  image: "flappy-thumbnail.jpg", // Add a screenshot of gameplay
-  tags: ["JavaScript", "HTML5", "Canvas"],
-  demoUrl: "https://flappy-bird-ruby-omega.vercel.app", 
-  githubUrl: "https://github.com/ProneilS/flappyBird",
-},
+    id: 4,
+    title: "Flappy Bird Clone",
+    description: "A browser-based remake of Flappy Bird using vanilla JS and HTML5 Canvas.",
+    image: "flappy-thumbnail.jpg",
+    tags: ["JavaScript", "HTML5", "Canvas"],
+    demoUrl: "https://flappy-bird-ruby-omega.vercel.app",
+    githubUrl: "https://github.com/ProneilS/flappyBird",
+  },
 ];
 
 

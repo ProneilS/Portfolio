@@ -18,7 +18,7 @@ export const HeroSection = () => {
             </h1>
           </h1> 
      <div className="mt-4">
-        <TextScramble texts={["Engineer", "AI Builder", "Innovator", "Developer"]} />
+        <TextScramble texts={["Engineer", "IAM Security Intern", "Full-Stack Developer", "AI Builder"]} />
       </div>
           <p className="text-lg md:text-xl text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-3">
           I'm an innovator building intelligent systems that push boundaries. 

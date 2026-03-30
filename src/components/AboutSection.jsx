@@ -1,4 +1,4 @@
-import { Cpu, Brain, Code } from "lucide-react";
+import { Cpu, Brain, Code, Shield } from "lucide-react";
 
 export const AboutSection = () => {
   return (
@@ -11,21 +11,22 @@ export const AboutSection = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
             <h3 className="text-2xl font-semibold">
-              Hardware Hacker + AI Explorer
+              Security Engineer & Full-Stack Developer
             </h3>
 
             <p className="text-muted-foreground">
-              I'm an Electronics & Instrumentation engineering student who loves
-              building things—from intelligent hardware prototypes to full-blown
-              AI systems. Whether it's deploying models on microcontrollers or
-              designing immersive user interfaces, I'm all in.
+              I'm a final-year Electronics & Instrumentation Engineering student
+              at Siddaganga Institute of Technology and an Identity & Access
+              Management Intern at Accenture, working within the IGA stream on
+              enterprise security solutions using SailPoint IdentityNow and
+              CyberArk.
             </p>
 
             <p className="text-muted-foreground">
-              My work lives at the intersection of Embedded Systems, AI, and
-              the Web. Projects like an AI-powered stethoscope, VR worlds, and
-              responsive portfolio sites show how I fuse creativity with
-              cutting-edge tech.
+              On the software side, I build full-stack web applications and
+              embedded AI systems — from real-time heart sound classifiers
+              running on ESP32 to production-ready web apps with Node.js
+              backends. I work across security, software, and hardware layers.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
@@ -33,9 +34,8 @@ export const AboutSection = () => {
                 Get In Touch
               </a>
 
-              <a
-                href="/PROBESTRES.pdf" target="_blank" rel="noopener noreferrer"
-
+              
+                <a href="/PROBESTRES.pdf" target="_blank" rel="noopener noreferrer"
                 className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
               >
                 Download CV
@@ -47,26 +47,13 @@ export const AboutSection = () => {
             <div className="gradient-border p-6 card-hover">
               <div className="flex items-start gap-4">
                 <div className="p-3 rounded-full bg-primary/10">
-                  <Brain className="h-6 w-6 text-primary" />
+                  <Shield className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg">Edge AI & ML</h4>
+                  <h4 className="font-semibold text-lg">Identity & Access Management</h4>
                   <p className="text-muted-foreground">
-                    Building and optimizing AI models that run on microcontrollers and low-resource devices.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div className="gradient-border p-6 card-hover">
-              <div className="flex items-start gap-4">
-                <div className="p-3 rounded-full bg-primary/10">
-                  <Cpu className="h-6 w-6 text-primary" />
-                </div>
-                <div className="text-left">
-                  <h4 className="font-semibold text-lg">Embedded Systems</h4>
-                  <p className="text-muted-foreground">
-                    Crafting intelligent hardware using sensors, microcontrollers, and real-time data processing.
+                    Configuring SailPoint IdentityNow and CyberArk for enterprise
+                    IGA and PAM in live client environments at Accenture.
                   </p>
                 </div>
               </div>
@@ -81,6 +68,21 @@ export const AboutSection = () => {
                   <h4 className="font-semibold text-lg">Full-Stack Development</h4>
                   <p className="text-muted-foreground">
                     Developing responsive frontends and powerful backends to bring ideas to life on the web.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="gradient-border p-6 card-hover">
+              <div className="flex items-start gap-4">
+                <div className="p-3 rounded-full bg-primary/10">
+                  <Brain className="h-6 w-6 text-primary" />
+                </div>
+                <div className="text-left">
+                  <h4 className="font-semibold text-lg">Embedded AI</h4>
+                  <p className="text-muted-foreground">
+                    Building and deploying AI models on microcontrollers and
+                    low-resource edge devices.
                   </p>
                 </div>
               </div>
