@@ -4,6 +4,7 @@ import { NotFound } from "./pages/NotFound";
 import { Toaster } from "@/components/ui/toaster";
 import { GlitchCursor } from "./components/GlitchCursor";
 import ScrollProgress from "./components/ScrollProgress";  // import the component
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
+      <SpeedInsights />
     </>
   );
 }
