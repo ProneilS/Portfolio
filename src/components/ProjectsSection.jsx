@@ -1,8 +1,17 @@
 import { ArrowRight, ExternalLink, Github } from "lucide-react";
 
 const projects = [
-  {
+    {
     id: 1,
+    title: "SecureAccess",
+    description: "AI-Powered Authentication System with Real-Time Anomaly Detection",
+    image: "secureaccess.jpeg",
+    tags: ["Node.js", "Express", "PostgreSQL", "Python", "JWT"],
+    demoUrl: "https://secure-access-ui.vercel.app",
+    githubUrl: "https://github.com/ProneilS/secure-access",
+  },
+  {
+    id: 2,
     title: "AI Stethoscope",
     description: "ESP32-edge AI stethoscope for real-time heart sound classification across 4 heart valves with up to 90% accuracy.",
     image: "visualisation.jpeg",
@@ -11,7 +20,7 @@ const projects = [
     githubUrl: "https://github.com/ProneilS/AI-Stethoscope",
   },
   {
-    id: 2,
+    id: 3,
     title: "Personal Portfolio",
     description: "Full-stack portfolio with React frontend, Node.js/Express backend, MySQL database, and RESTful API. Lighthouse score: 97.",
     image: "portfolio-thumbnail.png",
@@ -20,7 +29,7 @@ const projects = [
     githubUrl: "https://github.com/ProneilS/Portfolio",
   },
   {
-    id: 3,
+    id: 4,
     title: "Robotic Hand",
     description: "Gesture-controlled robotic hand performing yoga mudras using 4 servo motors with real-time LED display identification.",
     image: "robothand.jpeg",
@@ -29,7 +38,7 @@ const projects = [
     githubUrl: "#",
   },
   {
-    id: 4,
+    id: 5,
     title: "Flappy Bird Clone",
     description: "A browser-based remake of Flappy Bird using vanilla JS and HTML5 Canvas.",
     image: "flappy-thumbnail.jpg",
